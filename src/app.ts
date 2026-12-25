@@ -22,10 +22,15 @@ async function getBooks(): Promise<Book[] | undefined> {
     }
 }
 
-async function renderBooks():Promise<void> {
+async function render():Promise<void> {
+    bookList?.replaceChildren()
+
     try {
         const bookData: Book[] | undefined = await getBooks()
         console.log(bookData)
+        if(!bookData)return;
+
+        bookData.forEach(item => )
     }
     catch (error) {
         

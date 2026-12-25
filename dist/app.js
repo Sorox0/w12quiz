@@ -17,6 +17,8 @@ async function renderBooks() {
     try {
         const bookData = await getBooks();
         console.log(bookData);
+        console.log(typeof bookData);
+        console.log("test");
     }
     catch (error) {
     }
