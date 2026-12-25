@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: .5rem;
+
+    font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
+    line-height: 1.7;
+    color: #063423;
+
+    background: #f9e5cd;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.book-list {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: .5rem;
+}
+
+.book-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    padding: .5rem;
+
+    border: 1px solid #ffe4c4;
+    border-radius: .65rem;
+    background-color: #f6f3ef;
+    color: #075639;
+    font-weight: bold;
+}
+.card-info {
+    display: flex;
+    gap: .5rem;
+}
+
+.category-tag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: .1rem .5rem;
+    border-radius: 1rem;
+    font-size: .8rem;
+    color: #fff;
+    background-color: #146a63;
+}
+
+.submit-button,
+.cancel-button {
+    padding: .35rem 1rem;
+
+    border: 1px solid;
+    border-radius: .5rem;
+
+    font: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.edit-button {
+    background-color: #053961;
+    color: #fff;
+}
+
+.delete-button {
+    border-color: #a65350;
+    background-color: #f8e6e3;
+    color: #5b6d66;
+}
+
+.edit-button:hover, .delete-button:hover {
+    opacity: .8;
+}
